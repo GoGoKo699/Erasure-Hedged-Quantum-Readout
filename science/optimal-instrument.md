@@ -10,7 +10,7 @@ The polar decomposition of $`K_j`$ and the simultaneous unitary invariance of $`
 
 ```math
 \begin{aligned}
-S(e)&=1-\frac1d+\sum_{i<j}
+S(e)&=1-\frac1d+\sum_{i\lt j}
         \sqrt{\frac{(e_i-e_j)^2}{d^2}+4e_ie_j},\\
 F(e)&=\sum_{i=1}^d\left|e_i-\frac1d\right|.
 \end{aligned}
@@ -53,7 +53,7 @@ For $`a,b\ge0`$, the pair term in $`S`$ can be written as
 \sqrt{(a+b)^2-(1-d^{-2})(a-b)^2}.
 ```
 
-For $`a+b>0`$, this is the perspective of the concave function $`z\mapsto\sqrt{1-(1-d^{-2})z^2}`$ on $`[-1,1]`$. It extends continuously to $`(0,0)`$ and is concave throughout the nonnegative quadrant. Thus $`S`$ is symmetric and concave. Averaging spectrum entries within the group at or above $`1/d`$, or within the group at or below $`1/d`$, leaves $`F`$ fixed and can only raise $`S`$. For $`p>0`$, averaging unequal entries in one group strictly improves the objective because it strictly increases their mutual pair term at fixed pair sum. This proves the two-eigenvalue form. The uniform spectrum can be represented by any group size.
+For $`a+b\gt 0`$, this is the perspective of the concave function $`z\mapsto\sqrt{1-(1-d^{-2})z^2}`$ on $`[-1,1]`$. It extends continuously to $`(0,0)`$ and is concave throughout the nonnegative quadrant. Thus $`S`$ is symmetric and concave. Averaging spectrum entries within the group at or above $`1/d`$, or within the group at or below $`1/d`$, leaves $`F`$ fixed and can only raise $`S`$. For $`p\gt 0`$, averaging unequal entries in one group strictly improves the objective because it strictly increases their mutual pair term at fixed pair sum. This proves the two-eigenvalue form. The uniform spectrum can be represented by any group size.
 
 Let $`k`$ be the number of high entries, $`\ell=d-k`$ the number of low entries, and $`r`$ the total weight of the low group. The high and low values are $`(1-r)/k`$ and $`r/\ell`$, respectively, with $`0\le r\le\ell/d`$. Summing the equal-group and mixed-group contributions gives
 
@@ -69,7 +69,7 @@ P_*(d,p)&=\frac12+\frac{d}{4(d^2-1)}
 \end{aligned}
 ```
 
-The continuous maximization is concave for each $`k`$ and the domain is closed. For $`p>0`$, the mixed-group radical is strictly concave in $`r`$ for $`d\ge2`$, so testing its stationary point and the interval endpoints determines the optimum. Directly maximizing the convex-weighted branch scores retains the rate of every outcome, including erased attempts.
+The continuous maximization is concave for each $`k`$ and the domain is closed. For $`p\gt 0`$, the mixed-group radical is strictly concave in $`r`$ for $`d\ge2`$, so testing its stationary point and the interval endpoints determines the optimum. Directly maximizing the convex-weighted branch scores retains the rate of every outcome, including erased attempts.
 
 ## The two decoding settings
 

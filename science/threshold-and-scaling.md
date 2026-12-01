@@ -49,9 +49,9 @@ At the endpoint $`r=0`$, the spectrum is flat on a rank-$`k`$ subspace and zero 
 p\,(k+1)\frac{d-1}{d}+2q\frac{d-k}{d}.
 ```
 
-If its slope in $`k`$ is negative, the rank-one endpoint is best among these endpoints. Once $`p>p_{\mathrm{c}}(d)`$ it is strictly suboptimal. If the slope is nonnegative, then $`p(d-1)\ge2q`$. At every endpoint $`r=0`$, the right derivative of the objective is $`p(d-1)(2k+1)-2q>0`$, so these endpoints are again suboptimal. At the other endpoint $`r=\ell/d`$, the spectrum is uniform and $`S_k`$ has zero derivative. For $`p<1`$, decreasing $`r`$ raises the erasure score to first order. Uniform retention is therefore suboptimal in this range.
+If its slope in $`k`$ is negative, the rank-one endpoint is best among these endpoints. Once $`p\gt p_{\mathrm{c}}(d)`$ it is strictly suboptimal. If the slope is nonnegative, then $`p(d-1)\ge2q`$. At every endpoint $`r=0`$, the right derivative of the objective is $`p(d-1)(2k+1)-2q\gt 0`$, so these endpoints are again suboptimal. At the other endpoint $`r=\ell/d`$, the spectrum is uniform and $`S_k`$ has zero derivative. For $`p\lt 1`$, decreasing $`r`$ raises the erasure score to first order. Uniform retention is therefore suboptimal in this range.
 
-For $`p_{\mathrm{c}}(d)<p<1`$, the optimal spectrum is an interior point for at least one $`k`$ and has full rank with two distinct eigenvalues. The strict averaging argument for $`S`$ implies this form for every normalized spectrum used in an optimal fine-grained instrument. In particular, a classical mixture of projective instruments and direct storage cannot attain the optimum.
+For $`p_{\mathrm{c}}(d)\lt p\lt 1`$, the optimal spectrum is an interior point for at least one $`k`$ and has full rank with two distinct eigenvalues. The strict averaging argument for $`S`$ implies this form for every normalized spectrum used in an optimal fine-grained instrument. In particular, a classical mixture of projective instruments and direct storage cannot attain the optimum.
 
 The best success probability over projective instruments and direct storage, including their randomized mixtures, is
 
@@ -70,14 +70,14 @@ For $`d=2`$ the effects can be chosen as $`E_\pm=(I\pm tZ)/2`$, with $`0\le t\le
 t_*=
 \begin{cases}
 1, & 0\le p\le 2/5,\\
-\dfrac{4(1-p)}{\sqrt{9p^2+12(1-p)^2}}, & 2/5<p\le1,
+\dfrac{4(1-p)}{\sqrt{9p^2+12(1-p)^2}}, & 2/5\lt p\le1,
 \end{cases}
 \qquad
 P_*(2,p)=
 \begin{cases}
 \dfrac23, & 0\le p\le 2/5,\\
 \dfrac12+\dfrac p{12}
-  +\dfrac16\sqrt{p^2+\dfrac43(1-p)^2}, & 2/5<p\le1.
+  +\dfrac16\sqrt{p^2+\dfrac43(1-p)^2}, & 2/5\lt p\le1.
 \end{cases}
 ```
 
@@ -99,7 +99,7 @@ The limiting score is thus the maximum of $`\alpha(1-x^2)+2x`$ over $`0\le x\le1
 =
 \begin{cases}
 \tfrac12, & 0\le\alpha\le1,\\
-\tfrac14(\alpha+\alpha^{-1}), & \alpha>1.
+\tfrac14(\alpha+\alpha^{-1}), & \alpha\gt 1.
 \end{cases}
 ```
 
