@@ -14,9 +14,9 @@ Alice and Bob use a common basis for their systems. They have no preshared entan
 Write $`W`$ for the swap operator on the two systems and $`I`$ for the identity on the space indicated by the expression. The averaged state for the same-state hypothesis is the normalized symmetric projector. The conditional average of Bob's state under the orthogonal-state hypothesis, given Alice's pure state $`\psi`$, is $`(I-\psi)/(d-1)`$. Integrating over Alice's state gives
 
 ```math
-\rho_{\rm same}=\frac{I+W}{d(d+1)},\qquad
-\rho_{\rm orth}=\frac{dI-W}{d(d^2-1)},\qquad
-\rho_{\rm same}-\rho_{\rm orth}
+\rho_{\mathrm{same}}=\frac{I+W}{d(d+1)},\qquad
+\rho_{\mathrm{orth}}=\frac{dI-W}{d(d^2-1)},\qquad
+\rho_{\mathrm{same}}-\rho_{\mathrm{orth}}
 =\frac{W-I/d}{d^2-1}.
 ```
 
