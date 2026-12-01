@@ -1,0 +1,8 @@
+# Scientific account
+
+1. [Model and resources](model.md) defines the hypotheses, the timing of the erasure flag, and the scope of the optimization.
+2. [Optimal instrument](optimal-instrument.md) reduces arbitrary instruments to an explicit scalar program and constructs an attaining receiver.
+3. [Threshold and scaling](threshold-and-scaling.md) derives the exact transition, the qubit law, and the dimension-dependent asymptotics.
+4. [Bounded memory](bounded-memory.md) separates quantum dimension from survival probability and proves the phase boundaries for a smaller retained register.
+
+See [related work](../references/RELATED_WORK.md) for the comparison with noiseless bounded memory, overlap estimation, and information–disturbance tradeoffs. The [verification guide](../verification/README.md) gives finite checks.
