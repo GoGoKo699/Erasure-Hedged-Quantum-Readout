@@ -72,7 +72,9 @@ t_*=
 1, & 0\le p\le 2/5,\\
 \dfrac{4(1-p)}{\sqrt{9p^2+12(1-p)^2}}, & 2/5\lt p\le1,
 \end{cases}
-\qquad
+```
+
+```math
 P_*(2,p)=
 \begin{cases}
 \dfrac23, & 0\le p\le 2/5,\\
