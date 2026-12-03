@@ -1,6 +1,6 @@
 # Erasure-Hedged Quantum Readout
 
-> Exact comparison of sequential unknown quantum states with a single heralded-erasure memory and a persistent classical outcome.
+> Exact comparison of sequential unknown quantum states with a single heralded-erasure memory or unflagged depolarizing memory and a persistent classical outcome.
 
 - [README](README.md): main result, resources, and reproduction
 - [Scientific account](science/README.md): proof sequence
@@ -8,6 +8,7 @@
 - [Exact optimum](science/optimal-instrument.md): trace-norm converse and cyclic measurement
 - [Threshold and scaling](science/threshold-and-scaling.md): finite threshold, qubit expression, and large-dimension bias
 - [Bounded memory](science/bounded-memory.md): smaller retained register and phase diagram
+- [Unflagged memory](science/unflagged-memory.md): exact spectral program and endpoint optimality in every dimension
 - [Related work](references/RELATED_WORK.md): inherited tools and comparison with earlier measurements
 - [Learning route](learning/README.md): textbook bridge and milestones
 - [Verification](verification/README.md): reproducible finite checks and coverage

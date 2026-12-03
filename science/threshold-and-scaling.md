@@ -108,3 +108,5 @@ The limiting score is thus the maximum of $`\alpha(1-x^2)+2x`$ over $`0\le x\le1
 The corresponding projective-and-storage limit is $`\max\{2,\alpha\}/4`$. At $`\alpha=2`$, the leading coefficient improves from $`1/2`$ to $`5/8`$, a 25% increase in the bias above random guessing. This is a statement about the specified single-pair protocol and its survival model.
 
 [Model](model.md) · [Optimal instrument](optimal-instrument.md)
+
+The [unflagged experiment](unflagged-memory.md) gives scaled bias $`1/2`$ for the same $`p=2/d`$ regime. Its exact optimum allows arbitrary instruments and charges every trial.

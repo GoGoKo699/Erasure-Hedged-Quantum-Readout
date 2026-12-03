@@ -30,3 +30,9 @@ Now measure the first qubit in a fixed basis and save the label. Conditional on 
 ## Where the project’s derivation begins
 
 Watrous supplies the optimal readout once the two accessible states are specified. The research problem starts one stage earlier, with the choice of instrument that produces those states. The proof refines the instrument into single-Kraus outcomes, reduces each branch pair to a function of the eigenvalues of its effect, and uses symmetry to realize a maximizing spectrum as a complete instrument. Grouping eigenvalues into two values then gives the exact threshold $`p_c=2/(3d-1)`$ and the large-$`d`$ gain at $`p=2/d`$. These steps use the particular Haar input promise, independent flagged erasure and memory dimension. [Spectral reduction](../science/optimal-instrument.md) · [Threshold and scaling](../science/threshold-and-scaling.md) · [Smaller memories](../science/bounded-memory.md)
+
+## If the memory supplies no flag
+
+The same Helstrom rule applies when no replacement flag is accessible. For each encoder outcome, add the retained and replaced weighted differences first, then take the trace norm. In the flagged problem, taking the two norms first gives the decoder a separate sign decision after each flag.
+
+For the qubit example at $`p=2/3`$, both simple strategies score $`2/3`$ with either memory. The [unflagged proof](../science/unflagged-memory.md#exact-answer-for-a-qubit) shows that this value is optimal when the replacement output is maximally mixed and its event is hidden. The [flagged formula](../science/threshold-and-scaling.md#closed-form-for-a-qubit-memory) gives strictly higher success from a weak measurement at the same retention probability. Compare where the sign measurement is chosen in the two experiments.
