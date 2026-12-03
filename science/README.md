@@ -5,4 +5,6 @@
 3. [Threshold and scaling](threshold-and-scaling.md) derives the exact transition, the qubit law, and the dimension-dependent asymptotics.
 4. [Bounded memory](bounded-memory.md) separates quantum dimension from survival probability and proves the phase boundaries for a smaller retained register.
 
+5. [Unflagged memory](unflagged-memory.md) derives the exact spectral program, proves that a sharp first measurement or untouched storage is optimal in every dimension.
+
 See [related work](../references/RELATED_WORK.md) for the comparison with noiseless bounded memory, overlap estimation, and information–disturbance tradeoffs. The [verification guide](../verification/README.md) gives finite checks.

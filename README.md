@@ -12,12 +12,17 @@ p_{\mathrm{c}}=\frac{2}{3d-1},
 
 At survival probability $`2/d`$, the best projective or storage-only strategy has limiting scaled bias $`1/2`$. The weak measurement increases the leading bias by 25%. Each trial uses two input states, one lossy memory use, and at most $`\lceil\log_2 d\rceil`$ classical outcome bits. Every trial produces a decision.
 
+## What changes when the memory gives no flag?
+
+In the [unflagged experiment](science/unflagged-memory.md), replacement sends the memory to the maximally mixed state without a signal. In every dimension the optimum is exactly the higher success probability from a sharp first measurement and untouched storage. At $`p=2/d`$ the leading scaled bias is $`1/2`$ without the flag, compared with $`5/8`$ with it.
+
 ## Read the science
 
 - [Model and charged resources](science/model.md)
 - [Exact optimum and attaining measurement](science/optimal-instrument.md)
 - [Threshold, qubit formula, and large-dimension limit](science/threshold-and-scaling.md)
 - [Smaller quantum memories](science/bounded-memory.md)
+- [Unflagged depolarizing memory](science/unflagged-memory.md)
 - [Related work](references/RELATED_WORK.md)
 
 The receiver must finish encoding before the independent erasure flag can arrive. The bound assumes an inaccessible loss environment and a single persistent quantum register. The final readout may act jointly on a surviving memory and the second state.
@@ -32,6 +37,7 @@ Run from the repository root with Python 3 and NumPy:
 
 ```bash
 python3 verification/verify.py
+python3 verification/verify_unflagged.py
 ```
 
 The [verification guide](verification/README.md) describes the tested cases and numerical tolerances. The analytical proofs establish the statements at arbitrary dimension.

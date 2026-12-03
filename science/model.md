@@ -29,3 +29,5 @@ The analysis also applies to any pair of distinct, equally likely Werner states.
 The Haar model is also the minimax model when the orientation of the ordered input pair is arbitrary, the overlap is either one or zero, and shared randomness is free. Alice and Bob can apply a common, independently sampled Haar rotation to both input systems before running the protocol. The simultaneous unitary group acts transitively on each of the two sets of input pairs, so the conditional performance of the randomized protocol is constant over each set. Its worst-case equal-prior success then equals the optimal Haar-average success. Conversely, the worst-case performance of any protocol is bounded by its Haar average.
 
 [Exact instrument and decoder](optimal-instrument.md) · [Threshold and large-dimension limit](threshold-and-scaling.md)
+
+In the [unflagged experiment](unflagged-memory.md), the memory always returns a qudit. Its replacement output is maximally mixed, and the receiver learns only the first instrument outcome.
