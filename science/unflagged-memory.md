@@ -3,7 +3,7 @@
 The [flagged experiment](model.md) tells the receiver whether a stored qudit survives. Here the memory acts on the same qudit with the same retention probability p, and its output is always a qudit. With probability 1 minus p it replaces the stored state by the maximally mixed state. The replacement event is hidden. Alice's noiseless classical outcome is still available, and Bob decides from that outcome, the memory output, and the second input. The source, timing, dimensions, and restrictions on other resources are those of the full-dimensional flagged model.
 
 ```math
-\mathcal D_p(A)=p A+(1-p)\operatorname{Tr}(A)\frac{I}{d}.
+\mathcal D_p(A)=p A+(1-p)\mathrm{Tr}(A)\frac{I}{d}.
 ```
 
 The optimal success probability over all encoders and decoders equals the better of two tests in every dimension d at least two. The first measures the first qudit sharply and retains the outcome. The second stores the first qudit untouched and applies the swap measurement after the second arrives.
