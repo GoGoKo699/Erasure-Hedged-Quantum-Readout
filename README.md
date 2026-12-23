@@ -2,7 +2,7 @@
 
 Can a weak measurement make a quantum memory more useful when it may lose the entire stored state? Two unknown qudits arrive in sequence. The second is either identical to the first or orthogonal to it, with equal prior probabilities and a Haar-distributed orientation. Before the second arrival, the receiver can store one qudit in a memory that survives with probability $`p`$ and retain a noiseless classical outcome.
 
-A sharp measurement with a classical record is optimal through survival probability $`2/(3d-1)`$ in dimension $`d`$. Above that threshold and below perfect survival, a measurement with full-rank, nonuniform effects strictly outperforms every random mixture of projective measurements and untouched storage. Its classical outcome gives a comparison test after erasure, and its residual quantum state enables a joint test after survival.
+When the receiver learns whether the qudit survived, a sharp measurement with a classical record is optimal through survival probability $`2/(3d-1)`$ in dimension $`d`$. Above that threshold and below perfect survival, a measurement with full-rank, nonuniform effects strictly outperforms every random mixture of projective measurements and untouched storage. Its classical outcome gives a comparison test after erasure, and its residual quantum state enables a joint test after survival.
 
 ```math
 p_{\mathrm{c}}=\frac{2}{3d-1},
@@ -16,6 +16,18 @@ At survival probability $`2/d`$, the best projective or storage-only strategy ha
 
 In the [unflagged experiment](science/unflagged-memory.md), replacement sends the memory to the maximally mixed state without a signal. In every dimension the optimum is exactly the higher success probability from a sharp first measurement and untouched storage. At $`p=2/d`$ the leading scaled bias is $`1/2`$ without the flag, compared with $`5/8`$ with it.
 
+## Can the output reveal a reset?
+
+Suppose a surviving qudit arrives with a known side state $`\sigma`$, while a reset produces a fixed joint output $`\Omega`$. The receiver gets no additional flag. For $`p=\alpha/d`$ with fixed $`\alpha\gt1`$, the [reset theorem](science/reset-information.md) relates the loss of success probability to a simpler binary test.
+
+```math
+d(P_F-P_M)=\Theta_\alpha\!\left(
+1-\tfrac12\lVert I_d/d\otimes\sigma-\Omega\rVert_1
+\right).
+```
+
+Here $`P_F`$ is the optimum with a perfect flag and $`P_M`$ uses only the device output and the same classical record. The expression on the right measures how often a test confuses a surviving maximally mixed input with a reset, adding the two conditional errors. A pure reset preserves the leading flagged advantage. So does a reset to a maximally entangled pair even when neither marginal alone signals a reset.
+
 ## Read the science
 
 - [Model and charged resources](science/model.md)
@@ -23,6 +35,7 @@ In the [unflagged experiment](science/unflagged-memory.md), replacement sends th
 - [Threshold, qubit formula, and large-dimension limit](science/threshold-and-scaling.md)
 - [Smaller quantum memories](science/bounded-memory.md)
 - [Unflagged depolarizing memory](science/unflagged-memory.md)
+- [Imperfect flags and correlated resets](science/reset-information.md)
 - [Related work](references/RELATED_WORK.md)
 
 The receiver must finish encoding before the independent erasure flag can arrive. The bound assumes an inaccessible loss environment and a single persistent quantum register. The final readout may act jointly on a surviving memory and the second state.
@@ -38,9 +51,10 @@ Run from the repository root with Python 3 and NumPy:
 ```bash
 python3 verification/verify.py
 python3 verification/verify_unflagged.py
+python3 verification/verify_reset.py
 ```
 
-The [verification guide](verification/README.md) describes the tested cases and numerical tolerances. The analytical proofs establish the statements at arbitrary dimension.
+The [verification guide](verification/README.md) describes the tested cases and numerical tolerances. The reset comparison holds for sufficiently large dimensions at fixed survival coefficient.
 
 ## Purpose and contact
 

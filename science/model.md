@@ -31,3 +31,7 @@ The Haar model is also the minimax model when the orientation of the ordered inp
 [Exact instrument and decoder](optimal-instrument.md) · [Threshold and large-dimension limit](threshold-and-scaling.md)
 
 In the [unflagged experiment](unflagged-memory.md), the memory always returns a qudit. Its replacement output is maximally mixed, and the receiver learns only the first instrument outcome.
+
+## Device side information
+
+The [reset model](reset-information.md) keeps this source and timing. A side register is supplied by the device alongside the returned memory. It can carry evidence of a reset but cannot serve as an extra register for Alice to encode.
