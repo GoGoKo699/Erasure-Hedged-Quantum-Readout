@@ -36,3 +36,9 @@ Watrous supplies the optimal readout once the two accessible states are specifie
 The same Helstrom rule applies when no replacement flag is accessible. For each encoder outcome, add the retained and replaced weighted differences first, then take the trace norm. In the flagged problem, taking the two norms first gives the decoder a separate sign decision after each flag.
 
 For the qubit example at $`p=2/3`$, both simple strategies score $`2/3`$ with either memory. The [unflagged proof](../science/unflagged-memory.md#exact-answer-for-a-qubit) shows that this value is optimal when the replacement output is maximally mixed and its event is hidden. The [flagged formula](../science/threshold-and-scaling.md#closed-form-for-a-qubit-memory) gives strictly higher success from a weak measurement at the same retention probability. Compare where the sign measurement is chosen in the two experiments.
+
+## Two uses of a binary measurement
+
+Apply Theorem 3.4 first to a maximally mixed qudit and a known pure reset. Projection onto the reset state makes no error on a reset and accepts a surviving maximally mixed state with probability $`1/d`$. At equal priors its average error is $`1/(2d)`$. For joint outputs on two qudits the analogous projection onto a maximally entangled reset gives average error $`1/(2d^2)`$ against the maximally mixed pair. Tracing out either qudit would make the two states identical.
+
+Now Bob needs to compare the actual specimens. His preliminary test can disturb the stored specimen. Follow the [receiver proof](../science/reset-information.md#an-explicit-receiver) to see where the disturbance enters. For the converse, average a successful comparison projector over a fresh register in the low eigenspace of the effect. Why does a spectral threshold of that average distinguish reset from survival? This implication uses the structure of near-optimal effects in addition to the textbook discrimination rule.
