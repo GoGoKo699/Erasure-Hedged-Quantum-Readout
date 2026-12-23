@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '57903253c4a4970be2ada8dea387e2a83960cd19'
+      CAPTURE_REVISION: '228e374520ac36a5fa4c1875d1bb605c5671ed4a'
       PROOF_PAGE: 'science/reset-information.md'
     steps:
       - name: Check out validation helper source
