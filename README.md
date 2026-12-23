@@ -2,7 +2,7 @@
 
 Can a weak measurement make a quantum memory more useful when it may lose the entire stored state? Two unknown qudits arrive in sequence. The second is either identical to the first or orthogonal to it, with equal prior probabilities and a Haar-distributed orientation. Before the second arrival, the receiver can store one qudit in a memory that survives with probability $`p`$ and retain a noiseless classical outcome.
 
-A sharp measurement with a classical record is optimal through survival probability $`2/(3d-1)`$ in dimension $`d`$. Above that threshold and below perfect survival, a measurement with full-rank, nonuniform effects strictly outperforms every random mixture of projective measurements and untouched storage. Its classical outcome gives a comparison test after erasure, and its residual quantum state enables a joint test after survival.
+When the receiver learns whether the qudit survived, a sharp measurement with a classical record is optimal through survival probability $`2/(3d-1)`$ in dimension $`d`$. Above that threshold and below perfect survival, a measurement with full-rank, nonuniform effects strictly outperforms every random mixture of projective measurements and untouched storage. Its classical outcome gives a comparison test after erasure, and its residual quantum state enables a joint test after survival.
 
 ```math
 p_{\mathrm{c}}=\frac{2}{3d-1},

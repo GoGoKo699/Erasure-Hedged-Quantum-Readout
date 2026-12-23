@@ -114,7 +114,7 @@ Testing with $`Y`$ loses at most $`\Delta`$ on either contrast separately becaus
 2\mathrm{Tr}(Y D_-)\le\Delta ,
 ```
 
-where $`D_-`$ denotes the positive magnitude of the negative part. The first expression for loss follows by expanding the square and using $`P|A|=A_+`$. It uses both signs of the survival contrast.
+where $`D_-`$ denotes the positive magnitude of the negative part. The first left-hand side equals the survival loss. This follows by expanding the square and using $`P|A|=A_+`$. It uses both signs of the survival contrast.
 
 On $`G_M\otimes G_B`$, all absolute eigenvalues of the survival operator before multiplication by $`p`$ are bounded below by a constant times $`1/d`$. For distinct good indices its exchange block has off-diagonal $`\sqrt{x_i x_j}/d`$ and diagonal entries $`-x_i/d^2,-x_j/d^2`$. Thus for large enough $`d`$ both squared coordinates of its positive eigenvector are at least $`1/4`$, uniformly over the fixed intervals. The diagonal singletons are positive. These invariant blocks and the definition of $`L`$ give
 
