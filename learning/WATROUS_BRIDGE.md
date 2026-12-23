@@ -42,3 +42,15 @@ For the qubit example at $`p=2/3`$, both simple strategies score $`2/3`$ with ei
 Apply Theorem 3.4 first to a maximally mixed qudit and a known pure reset. Projection onto the reset state makes no error on a reset and accepts a surviving maximally mixed state with probability $`1/d`$. At equal priors its average error is $`1/(2d)`$. For joint outputs on two qudits the analogous projection onto a maximally entangled reset gives average error $`1/(2d^2)`$ against the maximally mixed pair. Tracing out either qudit would make the two states identical.
 
 Now Bob needs to compare the actual specimens. His preliminary test can disturb the stored specimen. Follow the [receiver proof](../science/reset-information.md#an-explicit-receiver) to see where the disturbance enters. For the converse, average a successful comparison projector over a fresh register in the low eigenspace of the effect. Why does a spectral threshold of that average distinguish reset from survival? This implication uses the structure of near-optimal effects in addition to the textbook discrimination rule.
+
+## When the first record changes the priors
+
+Use Watrous’s Theorem 3.4 on the [two-half telescope](../science/telescope.md). One source prepares $`zz`$ with probability $`1/2`$. The other prepares $`pp`$ or $`mm`$, each with unconditional probability $`1/4`$. Suppose Alice projects her first qutrit onto $`z`$ and records a hit. The hit has probability one on narrow and $`g^2`$ on wide. The posterior probability of narrow is now $`1/(1+g^2)`$. For Haar comparison both reduced states were maximally mixed and the posterior stayed at one half.
+
+If the memory is erased after this hit, Bob can still measure his second qutrit. His prior-weighted difference on this record is
+
+```math
+\tfrac12 zz^\dagger-\tfrac14 g^2(pp^\dagger+mm^\dagger).
+```
+
+Using this matrix directly counts the hit probability once. Alternatively divide it by $`(1+g^2)/2`$, solve the conditional test, and multiply the answer by that same probability. A miss rules out narrow altogether. What changes if Alice rotates the first projector away from $`z`$? The eigenvalues of the projector stay fixed, but its likelihoods can change. Compare the [two bases](../science/telescope.md#where-symmetry-enters) before following the proof that a small loss risk changes the optimal encoder.
