@@ -12,6 +12,10 @@ p_{\mathrm{c}}=\frac{2}{3d-1},
 
 At survival probability $`2/d`$, the best projective or storage-only strategy has limiting scaled bias $`1/2`$. The weak measurement increases the leading bias by 25%. Each trial uses two input states, one lossy memory use, and at most $`\lceil\log_2 d\rceil`$ classical outcome bits. Every trial produces a decision.
 
+## Does a small erasure risk change the best qubit encoder?
+
+For [two Haar-distributed qutrits](science/bounded-memory.md#one-qubit-memory), an encoder optimal on survival stays optimal down to survival probability $`73/121`$. The [two-half telescope test](science/telescope.md) from [Quantum-Superresolution-Memory](https://github.com/GoGoKo699/Quantum-Superresolution-Memory) uses the same qubit, classical record and flag timing. Its fixed input directions make the orientation of the measurement matter. Any positive erasure risk favors changing the survival-optimal encoder. At 90% survival a four-outcome instrument scores **0.872905696**, above **0.872250925** for the best mixture of classical readout and survival-optimal strategies.
+
 ## What changes when the memory gives no flag?
 
 In the [unflagged experiment](science/unflagged-memory.md), replacement sends the memory to the maximally mixed state without a signal. In every dimension the optimum is exactly the higher success probability from a sharp first measurement and untouched storage. At $`p=2/d`$ the leading scaled bias is $`1/2`$ without the flag, compared with $`5/8`$ with it.
@@ -34,6 +38,7 @@ Here $`P_F`$ is the optimum with a perfect flag and $`P_M`$ uses only the device
 - [Exact optimum and attaining measurement](science/optimal-instrument.md)
 - [Threshold, qubit formula, and large-dimension limit](science/threshold-and-scaling.md)
 - [Smaller quantum memories](science/bounded-memory.md)
+- [Haar and telescope tests with the same qubit budget](science/telescope.md)
 - [Unflagged depolarizing memory](science/unflagged-memory.md)
 - [Imperfect flags and correlated resets](science/reset-information.md)
 - [Related work](references/RELATED_WORK.md)
@@ -51,6 +56,7 @@ Run from the repository root with Python 3 and NumPy:
 ```bash
 python3 verification/verify.py
 python3 verification/verify_unflagged.py
+python3 verification/verify_telescope.py
 python3 verification/verify_reset.py
 ```
 

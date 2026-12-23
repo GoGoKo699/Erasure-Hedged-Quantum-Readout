@@ -98,3 +98,5 @@ p_{\mathrm h}(d,2)=\frac{1-qa^2}{1-qa^2+2qa}.
 ```
 
 Two qutrit inputs with one intervening qubit memory therefore have three phases separated by $`p_{\mathrm c}=3/11`$ and $`p_{\mathrm h}=73/121`$. The high-survival encoder uses three cyclic rank-two effects with both nonzero eigenvalues equal to $`1/2`$. A single projective partition into rank-two blocks is unavailable for dimension three.
+
+The threshold uses the Haar symmetry of the hypotheses. The [telescope comparison](telescope.md) keeps both dimensions and the flag rule fixed and exhibits a source for which every positive loss probability changes the best encoder.

@@ -6,5 +6,6 @@
 4. [Bounded memory](bounded-memory.md) separates quantum dimension from survival probability and proves the phase boundaries for a smaller retained register.
 5. [Unflagged memory](unflagged-memory.md) derives the exact spectral program and proves that a sharp first measurement or untouched storage is optimal in every dimension.
 6. [Reset information](reset-information.md) quantifies the value of a flag when reset has a known, possibly correlated output.
+7. [Telescope comparison](telescope.md) shows why changing the input ensemble can remove the entire high-survival region of optimal compression at fixed qutrit input and qubit memory.
 
 See [related work](../references/RELATED_WORK.md) for the comparison with noiseless bounded memory, overlap estimation, and information–disturbance tradeoffs. The [verification guide](../verification/README.md) gives finite checks.

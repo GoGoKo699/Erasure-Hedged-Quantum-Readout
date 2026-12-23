@@ -8,6 +8,7 @@
 - [Exact optimum](science/optimal-instrument.md): trace-norm converse and cyclic measurement
 - [Threshold and scaling](science/threshold-and-scaling.md): finite threshold, qubit expression, and large-dimension bias
 - [Bounded memory](science/bounded-memory.md): smaller retained register and phase diagram
+- [Matched telescope test](science/telescope.md) compares two qutrit sources with identical classical access and a single flagged qubit. It gives a strict separation from endpoint mixtures and identifies where Haar symmetry enters.
 - [Unflagged memory](science/unflagged-memory.md): exact spectral program and endpoint optimality in every dimension
 - [Reset information](science/reset-information.md) relates the comparison gap to a binary output test and gives a receiver.
 - [Related work](references/RELATED_WORK.md): inherited tools and comparison with earlier measurements

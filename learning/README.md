@@ -6,4 +6,6 @@ Start with John Watrous, *The Theory of Quantum Information* (Cambridge Universi
 
 The main prerequisites are eigenvalues and projectors, tensor products, and conditional probability. The [Watrous bridge](WATROUS_BRIDGE.md) introduces the quantum notation and works through a two-dimensional example. The [30-milestone map](MILESTONES.md) then tracks the model, exact optimization and large-dimension example, including the effect of hiding the memory flag. For direct access to the theorems and proofs, open the [scientific account](../science/README.md). The [verification guide](../verification/README.md) identifies the calculations that can be reproduced.
 
+At milestone 27, keep the qubit memory fixed and change the source. In the [telescope example](WATROUS_BRIDGE.md#when-the-first-record-changes-the-priors) the sign test still works, but the first record can change the odds before Bob looks at his qutrit.
+
 For the last step, compare two ways to learn about a reset. A detector can supply a flag, or the memory output itself can carry the evidence. The [reset theorem](../science/reset-information.md) shows how to turn these alternatives into two binary discrimination problems.
